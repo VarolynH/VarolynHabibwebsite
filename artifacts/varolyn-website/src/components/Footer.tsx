@@ -11,7 +11,7 @@ export function Footer() {
               <img
                 src="/varolyn-logo.png"
                 alt="Varolyn Healthcare"
-                className="h-14 w-auto object-contain brightness-0 invert"
+                className="h-16 w-auto object-contain"
                 loading="lazy"
               />
             </div>

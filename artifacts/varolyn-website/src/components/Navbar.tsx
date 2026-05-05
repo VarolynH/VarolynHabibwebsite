@@ -32,13 +32,13 @@ export function Navbar() {
       data-testid="navbar"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16">
+        <div className="flex items-center justify-between h-20 sm:h-24">
           <Link href="/" data-testid="link-logo">
             <div className="flex items-center gap-2">
               <img
                 src="/varolyn-logo.png"
                 alt="Varolyn Healthcare Logo"
-                className="h-12 w-auto object-contain"
+                className="h-16 sm:h-20 w-auto object-contain"
                 loading="lazy"
               />
             </div>
