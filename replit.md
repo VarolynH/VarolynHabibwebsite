@@ -25,3 +25,25 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - `pnpm --filter @workspace/api-server run dev` — run API server locally
 
 See the `pnpm-workspace` skill for workspace structure, TypeScript setup, and package details.
+
+## Artifacts
+
+### Varolyn Healthcare Website (`artifacts/varolyn-website`)
+- **Type**: react-vite, frontend-only (no backend needed)
+- **Preview Path**: `/`
+- **Stack**: React + Vite, TailwindCSS, Framer Motion, Wouter, React Hook Form + Zod
+- **Logo**: `/public/varolyn-logo.png` (from attached_assets)
+- **Pages**: Home, Services, About, Gallery, Contact Us, Blogs
+- **Features**:
+  - Sticky top CTA bar (WhatsApp + Call)
+  - Animated 3D service cards with mouse-tilt effect
+  - Glassmorphism cards throughout
+  - Framer Motion scroll animations
+  - Contact form with honeypot anti-spam
+  - LocalBusiness JSON-LD schema on home page
+  - FAQ schema on home + services pages
+  - Per-page SEO (title, description, OG tags)
+  - Google Maps embed on Contact page
+  - Mobile-first responsive design
+  - No login, no registration, no pricing
+- **Brand**: Teal primary (#0d9488 equivalent), Indigo secondary, Playfair Display headings, Inter body

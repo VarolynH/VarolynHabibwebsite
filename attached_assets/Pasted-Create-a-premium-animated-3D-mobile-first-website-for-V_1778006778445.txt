@@ -1,0 +1,76 @@
+Create a premium, animated 3D, mobile-first website for VAROLYN HEALTHCARE focused on “home healthcare in Bangalore / home nursing in Bangalore / caretaker service in Bangalore / patient care at home Bangalore / elderly care Bangalore / ICU at home Bangalore / physiotherapy at home Bangalore”. Goal: high conversion + fast load + secure. No login/registration. No pricing anywhere.
+
+MENU (exact): Home | Services | About | Gallery | Contact Us | Blogs
+
+BRAND STYLE:
+Clean healthcare premium look, calm and trustworthy. White background, soft blue/green gradients, glassmorphism cards, rounded corners. Use lightweight 3D (subtle depth, parallax, floating cards/icons), smooth micro-interactions, scroll-based animations. Must remain super fast on mobile.
+
+BUSINESS DETAILS (use exactly everywhere needed):
+Varolyn Healthcare
+Wework, Prestige Atlanta, Koramangala 1A Block, Koramangala 3 Block, Koramangala, Bengaluru, Karnataka 560034
+Phone/WhatsApp: 093820 04276
+Email: beintouch@varolyn.com
+
+HOME (structure similar to the pasted reference, but branded Varolyn):
+- Top sticky CTA buttons: WhatsApp Us + Call Us (093820 04276)
+- Hero H1 (SEO): “Affordable Home Nursing and Caretaker Service in Bangalore”
+  Subtext: “Compassionate elder care, palliative support, and patient care at home. Skilled, background-verified nurses and caregivers in Bengaluru.”
+- Trust badges (no fake logos): Quick Deployment, Live Chat, Verified Caregivers, Free Replacement*, Personalised At-Home Care
+  (*replacement subject to availability)
+- Service tiles (animated 3D cards):
+  Caregiver Services | Nursing Caregiver Services | Home Nursing Services | ICU at Home | Physiotherapy at Home | Travel Assistants | Hospital Attendants | Medical Equipment Support
+  Each tile: 1-line benefit + mini CTA “WhatsApp / Call”
+- “We’ve made it easy” lead form section:
+  Fields: Name, Phone, Email, City (Bengaluru default), Notes. Button: Request Call Back.
+  Add anti-spam: honeypot + rate limit + optional CAPTCHA.
+- Why Choose Us (3–6 blocks): Verified professionals, fast deployment, personalised care plan, transparent communication, supervision & support, replacement assistance.
+- Testimonials carousel (realistic tone, Bangalore families)
+- FAQ accordion (8–10 Bangalore-focused questions)
+- Final CTA strip: “Need home healthcare today in Bangalore?” Call/WhatsApp buttons.
+
+SERVICES PAGE:
+Create dedicated SEO sections with H2s and short paragraphs using keywords naturally:
+- Home Nursing Services in Bangalore
+- Caregiver / Caretaker Services in Bangalore (12/24 hrs wording allowed, no price)
+- ICU at Home in Bangalore (carefully worded: at-home critical care setup + monitoring support + trained staff coordination; not a hospital ICU replacement)
+- Physiotherapy at Home in Bangalore (service section, not a menu)
+- Elder care & post-operative care at home Bangalore
+- Hospital Attendants in Bangalore
+- Travel Assistants for Seniors Bangalore
+- Medical Equipment Support at Home Bangalore (coordination/rental support)
+After each section: CTA buttons (Call/WhatsApp) + “Request Callback”.
+
+ABOUT PAGE:
+Mission: human-centered healthcare with empathy + accessible technology. Explain verification, onboarding, patient-centric process, Bangalore coverage areas, and support. Add compliance-safe disclaimers (no overclaims). Add “How it Works” 3-step process.
+
+GALLERY PAGE:
+Use authentic, documentary-style photography brief: real Bangalore/South Indian home settings, caregivers and nurses assisting adult patients/elders, natural lighting, realistic skin texture, real environments. No staged stock-looking images. No minors/infants. Include captions with SEO: “Home nursing in Bangalore”, “Caretaker service in Koramangala”, etc.
+
+CONTACT US PAGE:
+Prominent contact:
+Call/WhatsApp: 093820 04276
+Email: beintouch@varolyn.com
+Address: Wework, Prestige Atlanta, Koramangala, Bengaluru 560034
+Add map embed (Koramangala).
+Add form (same fields) + CTA buttons.
+Add business hours if available (otherwise omit).
+
+BLOGS:
+Create SEO-first blog hub targeting Bangalore keywords. Add 8 starter blog titles and short excerpts, e.g.
+- “How to choose a home nurse in Bangalore”
+- “Caretaker vs nurse: what your family needs”
+- “ICU at home: when it helps and how to plan”
+- “Physiotherapy at home after surgery”
+Each blog must internally link to Services + Contact, include FAQ schema where relevant.
+
+TECHNICAL SEO:
+- Single H1 per page, clean URL slugs, fast image formats (webp), meta titles/descriptions for Bangalore.
+- Add LocalBusiness schema + FAQ schema + BlogPosting schema.
+- Add OpenGraph tags, sitemap, robots.txt.
+- Mobile performance target: very fast, minimal JS, lazy-load images.
+- Security: disable registration, protect forms, no exposed admin links.
+
+FOOTER:
+Service areas: Bengaluru/Bangalore, Koramangala and nearby.
+Disclaimer: “Varolyn Healthcare facilitates home healthcare services. Availability depends on assessment, scheduling, and staff availability. For emergencies, contact your nearest hospital/ambulance.”
+Generate full copy, headings, CTAs, and animated UI layout accordingly.
