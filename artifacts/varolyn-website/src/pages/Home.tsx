@@ -9,14 +9,17 @@ import { ContactForm } from "@/components/ContactForm";
 import { SEO } from "@/components/SEO";
 
 const services = [
-  { title: "Caregiver Services", desc: "Trained caregivers for daily assistance, companionship, and personal care at home.", icon: "🏠" },
-  { title: "Nursing Caregiver Services", desc: "Clinical-grade care by trained nursing professionals for complex health needs.", icon: "💊" },
-  { title: "Home Nursing Services", desc: "Skilled nurses for wound care, injections, and post-operative support at home.", icon: "🩺" },
-  { title: "ICU at Home", desc: "Critical care support at home — trained staff, monitoring coordination & setup.", icon: "🏥" },
-  { title: "Physiotherapy at Home", desc: "Certified physiotherapists for mobility recovery, pain management, and rehab.", icon: "🦽" },
-  { title: "Travel Assistants", desc: "Qualified assistants ensuring safe and comfortable travel for senior patients.", icon: "✈️" },
-  { title: "Hospital Attendants", desc: "Dedicated attendants to support patients during hospitalisation, 24/7.", icon: "🛏️" },
-  { title: "Medical Equipment", desc: "Coordination and rental support for medical equipment at home in Bangalore.", icon: "🔬" },
+  { title: "Nursing Care at Home in Bangalore", desc: "Skilled RN/GNM nurses for wound care, injections, IV therapy & post-operative recovery.", icon: "🩺" },
+  { title: "ICU at Home Services in Bangalore", desc: "Trained staff for critical care monitoring & support at home — complements hospital treatment.", icon: "🏥" },
+  { title: "Elder Care Services in Bangalore", desc: "Compassionate full-time or part-time care for seniors — dementia, palliative & daily support.", icon: "🧓" },
+  { title: "Physiotherapy at Home in Bangalore", desc: "Certified physiotherapists for post-surgery rehab, stroke recovery & mobility improvement.", icon: "🦽" },
+  { title: "Medical Equipment & Devices in Bangalore", desc: "Rent or purchase oxygen concentrators, hospital beds, wheelchairs & more at home.", icon: "🔬" },
+  { title: "Lab Tests at Home in Bangalore", desc: "Blood tests, urine analysis & diagnostic sample collection from your home in Bangalore.", icon: "🧪" },
+  { title: "Medicine Delivery in Bangalore", desc: "Timely delivery of prescribed medicines and healthcare supplies to your doorstep.", icon: "💊" },
+  { title: "Speech Therapist at Home in Bangalore", desc: "Certified speech therapists for stroke patients, swallowing disorders & communication rehab.", icon: "🗣️" },
+  { title: "Doctor Consultation at Home in Bangalore", desc: "Qualified doctors visit your home for assessment, diagnosis & care plan guidance.", icon: "👨‍⚕️" },
+  { title: "Baby & Mother Care at Home in Bangalore", desc: "Postpartum nursing & newborn support — trained baby nurses for mother and infant care.", icon: "👶" },
+  { title: "Stroke Care & Rehabilitation at Home in Bangalore", desc: "Integrated stroke recovery — nursing, physiotherapy & speech therapy under one care plan.", icon: "🧠" },
 ];
 
 const whyChooseUs = [
