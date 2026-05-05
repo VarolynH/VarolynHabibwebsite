@@ -6,6 +6,7 @@ import NotFound from "@/pages/not-found";
 import { StickyTopBar } from "@/components/StickyTopBar";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import { FloatingCTA } from "@/components/FloatingCTA";
 import Home from "@/pages/Home";
 import Services from "@/pages/Services";
 import About from "@/pages/About";
@@ -20,8 +21,9 @@ function Layout({ children }: { children: React.ReactNode }) {
     <div className="min-h-screen flex flex-col">
       <StickyTopBar />
       <Navbar />
-      <main className="flex-1">{children}</main>
+      <main className="flex-1 pb-20">{children}</main>
       <Footer />
+      <FloatingCTA />
     </div>
   );
 }
