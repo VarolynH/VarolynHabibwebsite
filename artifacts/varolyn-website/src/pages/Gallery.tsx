@@ -4,37 +4,37 @@ import { SEO } from "@/components/SEO";
 
 const galleryImages = [
   {
-    src: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&q=80",
+    src: "https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=800&q=80&auto=format",
     alt: "Home nursing in Bangalore",
     caption: "Home nursing in Bangalore — skilled nurses providing bedside care",
   },
   {
-    src: "https://images.unsplash.com/photo-1631815588090-d4bfec5b1ccb?w=800&q=80",
+    src: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=800&q=80&auto=format",
     alt: "Caretaker service in Koramangala",
     caption: "Caretaker service in Koramangala — compassionate daily assistance",
   },
   {
-    src: "https://images.unsplash.com/photo-1559757175-0eb30cd8c063?w=800&q=80",
+    src: "https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?w=800&q=80&auto=format",
     alt: "Elderly care at home Bangalore",
     caption: "Elder care at home Bangalore — dignified support for seniors",
   },
   {
-    src: "https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=800&q=80",
+    src: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80&auto=format",
     alt: "Physiotherapy at home Bangalore",
     caption: "Physiotherapy at home in Bangalore — guided mobility recovery",
   },
   {
-    src: "https://images.unsplash.com/photo-1527613426441-4da17471b66d?w=800&q=80",
+    src: "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=800&q=80&auto=format",
     alt: "Patient care at home Bangalore",
     caption: "Patient care at home Bangalore — personalised, attentive support",
   },
   {
-    src: "https://images.unsplash.com/photo-1666214280391-8ff5bd3c0bf0?w=800&q=80",
+    src: "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&q=80&auto=format",
     alt: "Home healthcare Bengaluru",
     caption: "Home healthcare in Bengaluru — medical professionals at your door",
   },
   {
-    src: "https://images.unsplash.com/photo-1584515933487-779824d29309?w=800&q=80",
+    src: "https://images.unsplash.com/photo-1551190822-a9333d879b1f?w=800&q=80&auto=format",
     alt: "ICU at home care Bangalore",
     caption: "ICU support at home — trained staff for critical care coordination",
   },

@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { Link } from "wouter";
 import {
@@ -7,6 +7,7 @@ import {
 } from "lucide-react";
 import { ContactForm } from "@/components/ContactForm";
 import { SEO } from "@/components/SEO";
+import { DNABackground } from "@/components/DNABackground";
 
 const services = [
   { title: "Nursing Care at Home in Bangalore", desc: "Skilled RN/GNM nurses for wound care, injections, IV therapy & post-operative recovery.", icon: "🩺" },
@@ -162,6 +163,7 @@ export default function Home() {
 
       {/* Hero */}
       <section className="hero-gradient pt-10 pb-16 px-4 overflow-hidden relative" data-testid="section-hero">
+        <DNABackground opacity={0.06} color1="#0d9488" color2="#6366f1" />
         <div className="absolute top-0 right-0 w-72 h-72 bg-primary/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 pointer-events-none" />
         <div className="absolute bottom-0 left-0 w-56 h-56 bg-indigo-500/5 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2 pointer-events-none" />
         <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
@@ -224,25 +226,37 @@ export default function Home() {
             transition={{ delay: 0.2, duration: 0.6 }}
             className="hidden lg:block"
           >
-            <div className="relative">
-              <div className="glass-card rounded-3xl p-8 float-animate">
-                <div className="grid grid-cols-2 gap-4">
-                  {[
-                    { label: "Verified Caregivers", icon: Shield, color: "bg-teal-50 text-teal-700" },
-                    { label: "Fast Deployment", icon: Clock, color: "bg-indigo-50 text-indigo-700" },
-                    { label: "Personalised Care", icon: Heart, color: "bg-rose-50 text-rose-700" },
-                    { label: "Live Support", icon: MessageCircle, color: "bg-amber-50 text-amber-700" },
-                  ].map(({ label, icon: Icon, color }) => (
-                    <div key={label} className={`${color} rounded-2xl p-4 flex flex-col gap-2`}>
-                      <Icon size={20} />
-                      <span className="text-xs font-semibold">{label}</span>
-                    </div>
-                  ))}
+            <div className="relative rounded-3xl overflow-hidden shadow-2xl">
+              <img
+                src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=900&q=85&auto=format"
+                alt="Professional home healthcare nurse with patient in Bangalore"
+                className="w-full h-[440px] object-cover object-center"
+                loading="eager"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent" />
+              {/* Floating badge bottom-left */}
+              <div className="absolute bottom-5 left-5 right-5">
+                <div
+                  className="glass-card rounded-2xl px-5 py-4 flex items-center justify-between"
+                  style={{ background: "rgba(255,255,255,0.88)", backdropFilter: "blur(16px)" }}
+                >
+                  <div>
+                    <p className="text-primary font-bold text-sm">Home Healthcare in Bangalore</p>
+                    <p className="text-slate-500 text-xs mt-0.5">Verified professionals — available 24/7</p>
+                  </div>
+                  <div className="flex -space-x-2">
+                    {["🩺","🏥","🦽"].map((ic, i) => (
+                      <div key={i} className="w-8 h-8 rounded-full bg-accent border-2 border-white flex items-center justify-center text-sm">
+                        {ic}
+                      </div>
+                    ))}
+                  </div>
                 </div>
-                <div className="mt-4 p-4 bg-primary/5 rounded-2xl text-center">
-                  <p className="text-primary font-semibold text-sm">Home Healthcare in Bangalore</p>
-                  <p className="text-slate-500 text-xs mt-1">Available 24 hours, 7 days</p>
-                </div>
+              </div>
+              {/* Top-right trust chip */}
+              <div className="absolute top-4 right-4 flex items-center gap-1.5 bg-green-500 text-white text-xs font-semibold px-3 py-1.5 rounded-full shadow-lg">
+                <span className="w-1.5 h-1.5 bg-white rounded-full animate-pulse" />
+                Available Now
               </div>
             </div>
           </motion.div>
@@ -338,7 +352,8 @@ export default function Home() {
       </section>
 
       {/* Why Choose Us */}
-      <section className="section-gradient py-16 px-4" data-testid="section-why-us">
+      <section className="section-gradient py-16 px-4 relative overflow-hidden" data-testid="section-why-us">
+        <DNABackground opacity={0.04} color1="#0d9488" color2="#6366f1" />
         <div className="max-w-7xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
