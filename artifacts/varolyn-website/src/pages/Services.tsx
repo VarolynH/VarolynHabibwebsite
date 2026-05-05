@@ -3,6 +3,7 @@ import { Phone, MessageCircle, ArrowRight } from "lucide-react";
 import { Link } from "wouter";
 import { SEO } from "@/components/SEO";
 import { ContactForm } from "@/components/ContactForm";
+import { ServicesQuickNav } from "@/components/ServicesQuickNav";
 
 const services = [
   {
@@ -236,7 +237,9 @@ export default function Services() {
 
       {/* Services List */}
       <section className="bg-white py-10 px-4" data-testid="section-services-list">
-        <div className="max-w-5xl mx-auto space-y-16">
+        <div className="max-w-6xl mx-auto flex gap-10 items-start">
+          <ServicesQuickNav />
+          <div className="flex-1 space-y-16 min-w-0">
           {services.map((service, i) => (
             <motion.div
               key={service.id}
@@ -264,6 +267,7 @@ export default function Services() {
               {i < services.length - 1 && <hr className="mt-12 border-slate-100" />}
             </motion.div>
           ))}
+          </div>
         </div>
       </section>
 

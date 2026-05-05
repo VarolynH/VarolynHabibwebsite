@@ -8,6 +8,9 @@ import {
 import { ContactForm } from "@/components/ContactForm";
 import { SEO } from "@/components/SEO";
 import { DNABackground } from "@/components/DNABackground";
+import { FloatingOrbs } from "@/components/FloatingOrbs";
+import { FloatingIcons } from "@/components/FloatingIcons";
+import { TestimonialsCarousel } from "@/components/TestimonialsCarousel";
 
 const services = [
   { title: "Nursing Care at Home in Bangalore", desc: "Skilled RN/GNM nurses for wound care, injections, IV therapy & post-operative recovery.", icon: "🩺" },
@@ -164,8 +167,8 @@ export default function Home() {
       {/* Hero */}
       <section className="hero-gradient pt-10 pb-16 px-4 overflow-hidden relative" data-testid="section-hero">
         <DNABackground opacity={0.06} color1="#0d9488" color2="#6366f1" />
-        <div className="absolute top-0 right-0 w-72 h-72 bg-primary/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 pointer-events-none" />
-        <div className="absolute bottom-0 left-0 w-56 h-56 bg-indigo-500/5 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2 pointer-events-none" />
+        <FloatingOrbs />
+        <FloatingIcons />
         <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
           <div>
             <motion.div
@@ -390,41 +393,20 @@ export default function Home() {
       </section>
 
       {/* Testimonials */}
-      <section className="bg-white py-16 px-4" data-testid="section-testimonials">
-        <div className="max-w-7xl mx-auto">
+      <section className="bg-white py-16 px-4 relative overflow-hidden" data-testid="section-testimonials">
+        <FloatingOrbs />
+        <div className="max-w-3xl mx-auto relative z-10">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-12"
+            className="text-center mb-10"
           >
             <span className="text-primary text-sm font-semibold uppercase tracking-widest">Testimonials</span>
-            <h2 className="text-3xl sm:text-4xl font-bold text-slate-800 mt-2 mb-3">What Bangalore Families Say</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold text-slate-800 mt-2 mb-2">What Bangalore Families Say</h2>
+            <p className="text-slate-400 text-sm">Over 500 families trusted Varolyn Healthcare in Bengaluru</p>
           </motion.div>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {testimonials.map((t, i) => (
-              <motion.div
-                key={t.name}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.1 }}
-                className="glass-card rounded-2xl p-6"
-                data-testid={`card-testimonial-${i}`}
-              >
-                <div className="flex gap-1 mb-3">
-                  {Array.from({ length: t.rating }).map((_, j) => (
-                    <Star key={j} size={14} className="text-amber-400 fill-amber-400" />
-                  ))}
-                </div>
-                <p className="text-slate-600 text-sm leading-relaxed mb-4 italic">"{t.text}"</p>
-                <div>
-                  <p className="font-semibold text-slate-800 text-sm">{t.name}</p>
-                  <p className="text-slate-400 text-xs">{t.location}</p>
-                </div>
-              </motion.div>
-            ))}
-          </div>
+          <TestimonialsCarousel testimonials={testimonials} />
         </div>
       </section>
 

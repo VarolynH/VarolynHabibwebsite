@@ -1,0 +1,24 @@
+REFERENCE UI/UX (inspired by https://eatnaked.co/):
+Replicate the overall interaction style and motion language of the reference site: bold hero typography, strong section rhythm, floating elements, decorative gradients, scroll-triggered reveals, smooth carousels, and playful micro-interactions—BUT adapted to a premium healthcare tone (calm, trustworthy, not flashy). Do NOT copy text or brand elements; only mimic the design system and animation patterns.
+
+MOTION + SCROLL EFFECTS (cool but non-laggy):
+- Big hero headline with subtle entrance animation + gentle parallax background.
+- Floating “micro elements” (health icons / abstract shapes) similar to the reference’s floating ingredient visuals; slow drift, lightweight, GPU-friendly.
+- Decorative gradient blobs behind sections (like the reference’s gradient accents) with subtle movement.
+- Section reveals on scroll: fade-up + slight scale-in for cards, staggered animations for lists.
+- Smooth card slider/carousel for Testimonials (like the reference’s “Join Slider” feel) with swipe support on mobile.
+- Accordion FAQ with smooth expand/collapse.
+- Sticky primary CTAs (Call/WhatsApp) that remain visible like the reference’s strong conversion buttons.
+
+DNA BACKGROUND ANIMATION:
+Add a subtle DNA/helix motion layer in the hero and 1–2 key sections. Must be lightweight: prefer Lottie JSON or compressed looping WebM, lazy-loaded, reduced-motion support, and never lag on mid-range Android.
+
+IMAGERY DIRECTION:
+Use photorealistic AI-generated visuals of South Indian ADULTS in Bengaluru home settings (Koramangala-style apartments), natural lighting, realistic skin texture. Keep it documentary and authentic. Avoid anything involving minors unless the client provides real consented photos.
+
+PERFORMANCE GUARANTEE RULES:
+- Mobile-first speed: minimal JS, lazy-load, WebP/AVIF, compress all media.
+- Limit animation layers; no heavy 3D libraries. Use subtle parallax + CSS transforms + lightweight Lottie only.
+- Maintain excellent readability: low-contrast backgrounds, strong text contrast, ample whitespace.
+
+Apply these reference-style UI/UX animations where relevant across Home and Services sections without changing the existing content structure, menu, CTAs, or page list.

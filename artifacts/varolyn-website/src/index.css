@@ -209,6 +209,56 @@
   animation: float 4s ease-in-out infinite;
 }
 
+/* Gradient orbs */
+@keyframes orbDrift1 {
+  0%   { transform: translate(0px, 0px) scale(1); }
+  33%  { transform: translate(40px, -30px) scale(1.06); }
+  66%  { transform: translate(-25px, 20px) scale(0.96); }
+  100% { transform: translate(0px, 0px) scale(1); }
+}
+@keyframes orbDrift2 {
+  0%   { transform: translate(0px, 0px) scale(1); }
+  40%  { transform: translate(-50px, 35px) scale(1.08); }
+  80%  { transform: translate(30px, -20px) scale(0.94); }
+  100% { transform: translate(0px, 0px) scale(1); }
+}
+@keyframes orbDrift3 {
+  0%   { transform: translate(0px, 0px) scale(1); }
+  50%  { transform: translate(20px, 40px) scale(1.04); }
+  100% { transform: translate(0px, 0px) scale(1); }
+}
+
+.orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(72px);
+  pointer-events: none;
+}
+.orb-1 {
+  width: 380px; height: 380px;
+  background: radial-gradient(circle, hsl(175 60% 38% / 0.14), transparent 70%);
+  top: -80px; left: -60px;
+  animation: orbDrift1 18s ease-in-out infinite;
+}
+.orb-2 {
+  width: 320px; height: 320px;
+  background: radial-gradient(circle, hsl(238 70% 62% / 0.12), transparent 70%);
+  bottom: -60px; right: -40px;
+  animation: orbDrift2 22s ease-in-out infinite;
+}
+.orb-3 {
+  width: 260px; height: 260px;
+  background: radial-gradient(circle, hsl(175 60% 38% / 0.08), transparent 70%);
+  top: 40%; left: 40%;
+  animation: orbDrift3 26s ease-in-out infinite;
+}
+
+/* Healthcare icon drift */
+@keyframes iconDrift {
+  0%   { transform: translateY(0px) rotate(0deg); opacity: 0.10; }
+  100% { transform: translateY(-22px) rotate(6deg); opacity: 0.16; }
+}
+
 /* Respect reduced-motion */
 @media (prefers-reduced-motion: reduce) {
   .float-animate {
